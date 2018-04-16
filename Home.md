@@ -9,7 +9,7 @@ Welcome to the Holdover3.github.io wiki!
 <body>
   <div class="container">
     <div class="nav">
-  <h2>Ollie</h2>
+  <h2>KKomul</h2>
     <ul>
       <li>Name</li>
       <li>Due Date</li>
