@@ -2,7 +2,7 @@ Welcome to the Holdover3.github.io wiki!
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Ollie Bike Sharing</title>
+  <title>KKomul's website</title>
   <meta charset="utf-8"/>
   <link rel="stylesheet" type="text/css" href="main.css">
 </head>
@@ -11,16 +11,16 @@ Welcome to the Holdover3.github.io wiki!
     <div class="nav">
   <h2>Ollie</h2>
     <ul>
-      <li>Sign Up</li>
-      <li>Search Bikes</li>
-      <li>Reserve a Bike </li>
-      <li>About Us</li>
+      <li>Name</li>
+      <li>Due Date</li>
+      <li>About us </li>
+      <li>Contact</li>
     </ul>
     </div>  
     <div class="main">
-    <h1>Ollie Bike Sharing</h1>
-  <h3>Share Your Pedals with the World.</h3>
-  <p>Need a set of wheels while you're in town? Use Ollie to pair your perfect vacation with a stylish, affordable bike rental. Here is a <a href="cities.html">list</a> of cities where you can find us.</p>
+    <h1>KKomul</h1>
+  <h3>Wonderful News!.</h3>
+  <p>We are haveing a baby girl!.</p>
   <video width="320" height="240" controls>
     <source src="https://s3.amazonaws.com/codecademy-content/projects/make-a-website/lesson-1/ollie.mp4">
   </video>
